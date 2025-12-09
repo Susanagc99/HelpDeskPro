@@ -1,0 +1,57 @@
+[
+  {
+    "ticketId": "69384dbf259726d09e7fcdd5",
+    "author": "1020490923",
+    "authorName": "Susana Gutiérrez",
+    "authorEmail": "admin@helpdeskpro.com",
+    "authorRole": "agent",
+    "message": "We're investigating the server connection issue. Our team is checking the network logs.",
+    "createdAt": { "$date": "2025-12-09T11:00:00.000Z" }
+  },
+  {
+    "ticketId": "69384dbf259726d09e7fcdd5",
+    "author": "1020458934",
+    "authorName": "Victoria Rojas",
+    "authorEmail": "susanarg1925@gmail.com",
+    "authorRole": "client",
+    "message": "Thank you. The issue is still happening. Should I try restarting the application?",
+    "createdAt": { "$date": "2025-12-09T11:15:00.000Z" }
+  },
+  {
+    "ticketId": "69384dbf259726d09e7fcdd6",
+    "author": "1003456789",
+    "authorName": "Pedro López",
+    "authorEmail": "pedro.lopez@helpdeskpro.com",
+    "authorRole": "agent",
+    "message": "I've checked your account settings. Please verify that the email address in your profile is correct.",
+    "createdAt": { "$date": "2025-12-09T09:15:00.000Z" }
+  },
+  {
+    "ticketId": "TICKET_ID_2",
+    "author": "1002345678",
+    "authorName": "Laura Martínez",
+    "authorEmail": "laura.martinez@company.com",
+    "authorRole": "client",
+    "message": "I've verified the email is correct: laura.martinez@company.com",
+    "createdAt": { "$date": "2025-12-09T09:30:00.000Z" }
+  },
+  {
+    "ticketId": "TICKET_ID_3",
+    "author": "1004567890",
+    "authorName": "Sofía Torres",
+    "authorEmail": "sofia.torres@helpdeskpro.com",
+    "authorRole": "agent",
+    "message": "We've optimized the database queries. The issue should be resolved now. Please confirm.",
+    "createdAt": { "$date": "2025-12-08T10:00:00.000Z" }
+  },
+  {
+    "ticketId": "TICKET_ID_3",
+    "author": "1005678901",
+    "authorName": "Luis Ramírez",
+    "authorEmail": "luis.ramirez@company.com",
+    "authorRole": "client",
+    "message": "Confirmed! The dashboard is loading much faster now. Thank you!",
+    "createdAt": { "$date": "2025-12-08T11:30:00.000Z" }
+  }
+]
+
